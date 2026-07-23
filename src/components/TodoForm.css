@@ -1,0 +1,40 @@
+.todo-form{
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.todo-form input{
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: rgba(218, 219, 219);
+    font-size: 16px;
+    outline: none;
+}
+
+.todo-form button{
+    padding: 14px 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    color: rgb(2, 13, 45);
+    background: rgb(218, 219, 219);
+    transition: .3s;
+}
+
+.todo-form button:hover{
+    background: rgb(157, 159, 151);
+}
+
+.todo-form button.active{
+
+    background: rgb(74, 132, 186);
+}
+
+.todo-form button.active:hover{
+
+    background: rgb(49, 97, 142);
+}

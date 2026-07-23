@@ -1,0 +1,26 @@
+.filters{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.filters button{
+    border: none;
+    padding: 10px 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    color: rgb(2, 13, 45);
+    background: rgba(218, 219, 219, .65);
+    transition: .3s;
+}
+
+.filters button:hover{
+    background: rgb(157, 159, 151);
+}
+
+.filters button.active{
+    background: rgb(53, 132, 186);
+    color: rgb(2, 13, 45);
+}

@@ -1,0 +1,52 @@
+.todo-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 5px 15px;
+    border-radius: 15px;
+    background: rgb(218, 219, 219);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(157, 159, 151, 0.3);
+    transition: .25s ease;
+}
+
+.todo-item input{
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    accent-color: rgb(84, 132, 186);
+}
+
+.todo-item:hover{
+    transform: translateY(-2px);
+    background: rgba(157, 159, 151, 0.6);
+}
+
+.todo-item span{
+    flex: 1;
+    font-size: 17px;
+    color: rgb(53, 96, 143);
+    font-weight: 500;
+}
+
+.completed{
+    text-decoration: line-through;
+    color: rgb(53, 96, 143);
+    opacity: .7;
+}
+
+.delete-btn{
+    background: none;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 8px 14px;
+     color: rgb(166, 40, 41);
+    transition: .3s;
+}
+
+.delete-btn:hover{
+    transform: scale(1.2);
+    color: rgb(204, 35, 43);
+}

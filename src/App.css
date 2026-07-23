@@ -1,0 +1,27 @@
+.app{
+  width: 90%;
+  max-width: 950px;
+  min-width: 650px;
+  margin-bottom: 30px;
+  padding: 35px;
+  border-radius: 25px;
+  font-size: 18px;
+  border: 1px solid rgba(214, 212, 201, .35);
+  box-shadow: 0 8px 32px rgba(53, 96, 143, 0.15);
+  background: rgba(214, 212, 201, .18);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.app h1{
+  text-align: center;
+  color: rgb(53, 96, 143);
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.app p{
+  text-align: center;
+  color: rgb(2, 13, 45);
+  margin-bottom: 25px;
+}
