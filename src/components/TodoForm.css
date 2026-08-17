@@ -38,3 +38,15 @@
 
     background: rgb(49, 97, 142);
 }
+
+@media (max-width: 600px) {
+    .todo-form {
+        flex-direction: column;
+    }
+    .todo-form input {
+        width: 100%;
+    }
+    .todo-form button {
+        width: 100%;
+    }
+}
